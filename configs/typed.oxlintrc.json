@@ -1,0 +1,6 @@
+{
+    "plugins": ["typescript"],
+    "categories": { "correctness": "off" },
+    "ignorePatterns": ["**/dist/**", "examples/**", "dev-docs/**"],
+    "rules": { "typescript/no-floating-promises": "error" }
+}

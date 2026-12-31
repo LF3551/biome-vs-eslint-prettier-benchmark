@@ -1,0 +1,23 @@
+{
+    "projects": {
+        "vue-core": {
+            "repo": "https://github.com/vuejs/core",
+            "commit": "1d11d9d02fc16658559e7ca2a625008ea1fca241",
+            "prettier": { "semi": false, "singleQuote": true, "arrowParens": "avoid" }
+        },
+        "excalidraw": {
+            "repo": "https://github.com/excalidraw/excalidraw",
+            "commit": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e",
+            "prettier": {
+                "proseWrap": "never",
+                "trailingComma": "all",
+                "overrides": [{ "files": ["*.json"], "options": { "printWidth": 256 } }]
+            }
+        },
+        "grafana": {
+            "repo": "https://github.com/grafana/grafana",
+            "commit": "822509ba42a36be408d049829f103afb6cbe1001",
+            "prettier": { "trailingComma": "es5", "singleQuote": true, "printWidth": 120 }
+        }
+    }
+}

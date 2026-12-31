@@ -1,0 +1,11 @@
+{
+    "root": true,
+    "vcs": { "enabled": false },
+    "files": { "includes": ["**", "!**/dist", "!examples", "!dev-docs"] },
+    "formatter": { "enabled": false },
+    "assist": { "enabled": false },
+    "linter": {
+        "domains": { "types": "none" },
+        "rules": { "preset": "none", "nursery": { "noFloatingPromises": "error" } }
+    }
+}

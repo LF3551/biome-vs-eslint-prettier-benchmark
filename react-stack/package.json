@@ -1,0 +1,16 @@
+{
+    "name": "react-stack",
+    "private": true,
+    "type": "module",
+    "devDependencies": {
+        "@biomejs/biome": "2.6.12",
+        "@eslint/js": "9.39.5",
+        "eslint": "9.39.5",
+        "eslint-config-prettier": "10.3.0",
+        "eslint-plugin-jsx-a11y": "6.10.2",
+        "eslint-plugin-react": "7.37.5",
+        "eslint-plugin-react-hooks": "7.1.1",
+        "typescript": "6.0.3",
+        "typescript-eslint": "8.79.0"
+    }
+}
